@@ -3,6 +3,7 @@ import Home from './pages/Home';
 import Citas from './pages/Citas';
 import CitaDetalle from './pages/CitaDetalle';
 import NotFound from './pages/NotFound';
+import './App.css';
 
 function App() {
   return (
